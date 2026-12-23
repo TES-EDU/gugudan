@@ -21,3 +21,11 @@ npm install
 # 개발 서버 실행
 npm run dev
 ```
+
+## 개발 기여
+
+**[maji-tenshi](https://github.com/maji-tenshi)**
+
+단별 문제와 플래시카드를 만들고, 학생의 응시 결과를 반별로 확인하는 선생님 화면을 개발했습니다.
+
+[구구단 문제](src/data/gugudanData.ts) · [반별 성적](src/components/screens/admin/MathAdminPage.tsx)
